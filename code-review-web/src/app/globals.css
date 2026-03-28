@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070b12;
+  --foreground: #f4f6fb;
+
+  --card: rgba(12, 18, 30, 0.72);
+  --card-foreground: #f4f6fb;
+
+  --popover: #0b111c;
+  --popover-foreground: #f4f6fb;
+
+  --primary: #2bd6c4;
+  --primary-foreground: #061016;
+
+  --secondary: #111827;
+  --secondary-foreground: #f4f6fb;
+
+  --muted: #0f172a;
+  --muted-foreground: #9aa4b2;
+
+  --accent: #f7c96b;
+  --accent-foreground: #1b1202;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(148, 163, 184, 0.18);
+  --input: rgba(148, 163, 184, 0.2);
+  --ring: #2bd6c4;
+
+  --radius: 0.9rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.surface-card {
+  background: rgba(8, 14, 24, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow: 0 20px 40px rgba(3, 7, 18, 0.55);
+  backdrop-filter: blur(16px);
+}
+
+.aurora-bg {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(43, 214, 196, 0.22), transparent 60%),
+    radial-gradient(900px 500px at -10% 20%, rgba(247, 201, 107, 0.18), transparent 60%),
+    radial-gradient(500px 300px at 50% 0%, rgba(66, 120, 255, 0.08), transparent 60%);
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(8, 14, 24, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.glass-card {
+  background: rgba(8, 14, 24, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  box-shadow: 0 10px 30px rgba(3, 7, 18, 0.4);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

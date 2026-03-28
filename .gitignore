@@ -1,0 +1,45 @@
+# Workspace-wide ignores
+*.log
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Backend artifacts
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.cache/
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+
+# Frontend artifacts
+code-review-web/node_modules/
+code-review-web/.next/
+code-review-web/out/
+code-review-web/coverage/
+code-review-web/.turbo/
+code-review-web/.env*
+!code-review-web/.env.example
