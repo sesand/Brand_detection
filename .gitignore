@@ -9,19 +9,77 @@ Thumbs.db
 # Editor/IDE
 .vscode/
 .idea/
+.cursorignore
+.cursorindexingignore
 
 # Env files
 .env
 .env.*
 !.env.example
+.envrc
 
 # Python
 __pycache__/
-*.pyc
+*.py[codz]
+*$py.class
 *.pyo
 *.pyd
+*.so
+.python-version
 .venv/
 venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pypackages__/
+.pixi/
+.pdm-python
+.pdm-build/
+
+# Build and packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+# Test and tooling caches
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+cython_debug/
 
 # Backend artifacts
 backend/venv/
@@ -34,6 +92,29 @@ backend/.cache/
 backend/data/*.db
 backend/data/*.sqlite
 backend/data/*.sqlite3
+instance/
+.webassets-cache
+.scrapy
+docs/_build/
+.pybuilder/
+target/
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+celerybeat-schedule
+celerybeat.pid
+*.mo
+*.pot
+*.sage.py
+site/
+.abstra/
+.pypirc
+marimo/_static/
+marimo/_lsp/
+__marimo__/
 
 # Frontend artifacts
 code-review-web/node_modules/
